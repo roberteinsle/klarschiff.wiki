@@ -13,7 +13,7 @@ Dieses Wiki beschreibt, was Klarschiff kann und wie es eingerichtet wird – fü
 ## Funktionen
 | Bereich | Wofür | Wer |
 |---|---|---|
-| [Schichten](Schichten) | Putzschichten je Mietobjekt planen, ändern und absagen; offene Schichten auf dem Handy übernehmen | Plattform-Admin, Firmen-Admin, Reinigungskraft |
+| [Schichten](Schichten) | Putzschichten je Mietobjekt planen, ändern und absagen; offene Schichten auf dem Handy übernehmen; Kennzahlen auf der Übersicht | Plattform-Admin, Firmen-Admin, Reinigungskraft |
 | [Checklisten](Checklisten) | Checkliste je Mietobjekt mit Abschnitten, Hinweisen, Referenzfotos und Fotopflicht; Import aus Datei; in der Schicht abhaken und „Wohnung ist bereit“ melden | Plattform-Admin, Firmen-Admin, Reinigungskraft |
 | [Firmen, Mietobjekte und Rollen](Firmen-Mietobjekte-und-Rollen) | Mandanten (Vermieter), ihre Wohnungen, Benutzer und welche Reinigungskraft welche Wohnung betreut; Änderungsprotokoll | Plattform-Admin, Firmen-Admin |
 | [E-Mail-Versand](E-Mail-Versand) | SMTP-Zugang global und je Firma | Plattform-Admin, Firmen-Admin |
