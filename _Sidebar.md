@@ -9,6 +9,7 @@
 **Funktionen**
 - [Schichten](Schichten)
 - [Checklisten](Checklisten)
+- [MCP: Checklisten mit Claude](MCP)
 - [Firmen, Mietobjekte und Rollen](Firmen-Mietobjekte-und-Rollen)
 - [E-Mail-Versand](E-Mail-Versand)
 - [Landingpage](Landingpage)
